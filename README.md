@@ -1,59 +1,66 @@
-# Hey, I'm Dipesh Shinde 👋
+# 👋 Hey, I'm Dipesh Shinde
 
-### AI/ML Student · Developer · Technology Enthusiast
+### AI/ML Student · Developer · Technology Explorer
 
-I enjoy exploring technology, building software, and turning ideas into practical solutions.
-
-Currently focused on artificial intelligence, machine learning, software development, and intelligent AI-powered applications.
+Building ideas into software. Exploring AI, intelligent systems, and the technology shaping tomorrow.
 
 ---
 
-### 🚀 About Me
+## 🧑‍💻 About Me
 
 - 🎓 AI/ML student at IIST Indore.
-- 💻 Interested in software development and artificial intelligence.
-- 🤖 Exploring AI agents and intelligent applications.
-- 🌱 Continuously learning and improving my development skills.
-- 🛠️ Building personal projects and experimenting with new technologies.
-- 📍 Based in Indore, India.
+- 🤖 Exploring Artificial Intelligence, Machine Learning, and AI Agents.
+- 💻 Interested in software engineering and backend development.
+- 🚀 Currently building **PROJECT DEV**, a personal AI-agent system.
+- 🌱 Learning, experimenting, and building consistently.
+- 📍 Indore, India.
 
-### 🧰 Technologies & Tools
+## ⚡ Tech Stack
 
-**Languages & Development**
+**Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=3776AB)
+![SQL](https://img.shields.io/badge/SQL-181818?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Dart](https://img.shields.io/badge/Dart-181818?style=flat-square&logo=dart&logoColor=0175C2)
 
-**Tools & Platforms**
+**Tools & Technologies**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-181818?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=flat-square&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=4479A1)
 
-### 🎯 Current Focus
+## 🎯 Currently Exploring
 
 - Artificial Intelligence & Machine Learning
-- AI Agent Development
-- Backend Development
-- Building practical software projects
+- AI Agent Architecture
+- Backend Engineering
+- Practical software development
 
-### 📌 Featured Work
+## 🚀 Featured Project
 
-**PROJECT DEV** — A personal AI-agent system currently under development.
+### PROJECT DEV
+A personal AI-agent system focused on intelligent workflows, automation, and practical assistance.
 
-### 📊 GitHub Activity
+[Explore my repositories →](https://github.com/dipeshshinde0610-beep?tab=repositories)
 
-![GitHub Contributions](https://img.shields.io/badge/Contributions-Building%20Every%20Day-2ea44f?style=flat-square&logo=github)
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dipeshshinde0610-beep&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dipeshshinde0610-beep&layout=compact&theme=github_dark&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=dipeshshinde0610-beep&theme=github-dark-blue&hide_border=true)
 
 ---
 
-### 🤝 Connect With Me
+## 🤝 Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dipeshshinde0610-beep)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181818?style=for-the-badge&logo=github)](https://github.com/dipeshshinde0610-beep)
 
 ---
 
-*Learning continuously. Building consistently. Improving every day.*
+<p align="center">
+  <i>Learning continuously. Building consistently. Improving every day.</i>
+</p>
