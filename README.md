@@ -65,4 +65,4 @@ A personal AI-agent system focused on intelligent workflows, automation, and pra
 <p align="center">
   <i>Learning continuously. Building consistently. Improving every day.</i>
 </p>
-](https://teamily.ai/chat)
+
