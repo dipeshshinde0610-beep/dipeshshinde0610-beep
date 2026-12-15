@@ -26,7 +26,7 @@ Building ideas into software. Exploring AI, intelligent systems, and the technol
 **Tools & Technologies**
 
 ![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=FFFFFF)
 ![VS Code](https://img.shields.io/badge/VS_Code-181818?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=4479A1)
@@ -41,13 +41,14 @@ Building ideas into software. Exploring AI, intelligent systems, and the technol
 ## 🚀 Featured Project
 
 ### PROJECT DEV
+
 A personal AI-agent system focused on intelligent workflows, automation, and practical assistance.
 
 [Explore my repositories →](https://github.com/dipeshshinde0610-beep?tab=repositories)
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dipeshshinde0610-beep&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dipeshshinde0610-beep&show_icons=true&theme=github_dark&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dipeshshinde0610-beep&layout=compact&theme=github_dark&hide_border=true)
 
