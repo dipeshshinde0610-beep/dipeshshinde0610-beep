@@ -1,100 +1,59 @@
+<!-- ==================== HEADER ==================== -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=700&lines=DIPESH+SHINDE;AI%2FML+Student+%26+Systems+Builder;Building+Autonomous+Agents+%26+Personal+AI+OS" alt="Typing SVG" />
+</p>
 
-<div align="center">
-  <img src="assets/github-banner.png" width="100%" alt="Dipesh Shinde — Developer Portfolio Banner">
-</div>
+<p align="center">
+  <em>Building intelligent applications, exploring AI agents, and turning ideas into practical software.</em>
+</p>
 
-<br>
-
-<div align="center">
-
-### AI/ML STUDENT · SOFTWARE DEVELOPER · AI AGENT EXPLORER
-
-**Learn · Build · Innovate**
-
-</div>
-
----
-
-<table>
-<tr>
-<td width="52%" valign="top">
-
-## 👤 About Me
-
-Hey, I'm **Dipesh Shinde** — an AI/ML student interested in building intelligent systems, exploring AI agents, and turning ideas into practical software.
-
-- 🎓 AI/ML Student at IIST Indore
-- 💻 Interested in Software Development & AI
-- 🤖 Exploring intelligent applications and AI agents
-- 🚀 Building PROJECT DEV
-- 📍 Indore, India
-
-## ⭐ Featured Project
-
-### PROJECT DEV
-
-A personal AI-agent system focused on:
-
-- Intelligent workflows
-- Task automation
-- AI-powered assistance
-- Practical software development
-
-*Currently under development.*
-
-</td>
-<td width="48%" valign="top">
-
-## 💻 Tech Stack
-
-**Languages & Data**
-
-![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
-![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Dart](https://img.shields.io/badge/Dart-161B22?style=for-the-badge&logo=dart&logoColor=0175C2)
-
-**Tools & Technologies**
-
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1)
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dipeshshinde0610-beep&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=dipeshshinde0610-beep&theme=github-dark-blue&hide_border=true)
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-Indore%2C%20India-0D1117?style=flat-square&logo=googlemaps&logoColor=00F0FF" alt="Location" />
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Full--Stack-0D1117?style=flat-square&logo=probot&logoColor=6366F1" alt="Focus" />
+  <img src="https://img.shields.io/badge/Status-Building%20%F0%9F%9A%80-0D1117?style=flat-square&logoColor=00F0FF" alt="Status" />
+</p>
 
 ---
 
-## 🎯 Currently Exploring
+### 01 // ABOUT & FOCUS
 
-| Area | Interest |
-|:---|:---|
-| Artificial Intelligence | Machine Learning & intelligent systems |
-| AI Agents | Agent architecture & automation |
-| Software Engineering | Backend development |
-| Development | Building practical applications |
+- **AI & ML Engineering:** Designing practical intelligent applications and exploring autonomous AI agents.
+- **Systems Architecture:** Building full-stack software with TypeScript, Python, and clean data workflows.
+- **Currently Working On:** Personal AI Operating Systems, connected digital universes, and scalable web apps.
 
 ---
 
-<div align="center">
+### 02 // TECH STACK
 
-## 🤝 Connect With Me
+<p align="left">
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=00F0FF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=6366F1" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=00F0FF" alt="Node.js" />
+  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=6366F1" alt="React" />
+  <img src="https://img.shields.io/badge/Dart-0D1117?style=for-the-badge&logo=dart&logoColor=00F0FF" alt="Dart" />
+  <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=6366F1" alt="SQL" />
+  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00F0FF" alt="Git" />
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Visit_Profile-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dipeshshinde0610-beep)
+---
 
-<br>
+### 03 // FEATURED PROJECTS
 
-### LEARNING CONTINUOUSLY.
-### BUILDING CONSISTENTLY.
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[PROJECT-DEV-Personal-AI-OS](https://github.com/dipeshshinde0610-beep/PROJECT-DEV-Personal-AI-OS)** | Personal AI Operating System *(Private)* | `TypeScript` |
+| **[consesus_cosmos](https://github.com/dipeshshinde0610-beep/consesus_cosmos)** | Platform for multiple people to create and inhabit connected personal digital universes *(Private)* | `TypeScript` |
+| **[student_records](https://github.com/dipeshshinde0610-beep/student_records)** | Full-stack student records management application *(Private)* | `TypeScript` |
 
-*Improving every day.*
+---
 
-</div>
+### 04 // SYSTEM METRICS
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dipeshshinde0610-beep&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=6366f1&text_color=c9d1d9&ring_color=00f0ff" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=dipeshshinde0610-beep&hide_border=true&background=0d1117&ring=00f0ff&fire=6366f1&currStreakLabel=00f0ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dipeshshinde0610-beep&layout=compact&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=c9d1d9" alt="Top Languages" />
+</p>
