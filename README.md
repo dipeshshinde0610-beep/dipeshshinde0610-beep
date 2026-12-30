@@ -1,16 +1,22 @@
 <div align="center">
 
-<!-- Colorful typing header in a playful marker/hand-drawn style (with clean fallback) -->
 <img
-  src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&weight=700&size=36&duration=3200&pause=900&color=FF5C8D&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=110&lines=Hello!+I'm+Dipesh+Shinde;Building+AI+agents+%26+systems+%3A)"
-  alt="Hello! I'm Dipesh Shinde"
+  src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&weight=800&size=44&duration=4000&pause=10000&color=38BDF8&center=true&vCenter=true&repeat=false&width=640&height=78&lines=DIPESH+SHINDE"
+  alt="DIPESH SHINDE"
 />
 
 <img src="./assets/github-banner.png" alt="Dipesh Shinde Banner" width="100%" />
 
-</div>
+<img
+  src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&weight=600&size=20&duration=3600&pause=1200&color=2DD4BF&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=78&lines=building+intelligent+software%2C+experimenting+with+agentic+workflows%2C;and+turning+ideas+into+practical+systems."
+  alt="building intelligent software, experimenting with agentic workflows, and turning ideas into practical systems."
+/>
 
-I'm an AI/ML student &amp; developer from **Indore, Madhya Pradesh, India** — building intelligent software, experimenting with agentic workflows, and turning ideas into practical systems.
+**AI/ML student &amp; developer**  
+from **Indore**, <sub><sup>Indore</sup></sub>  
+**Madhya Pradesh, India**
+
+</div>
 
 ### About Me
 
@@ -31,12 +37,10 @@ I'm an AI/ML student &amp; developer from **Indore, Madhya Pradesh, India** — 
 
 ### Featured Modules
 
-| Module | What It Is | Status |
-| :--- | :--- | :--- |
-| [AIML-1-V-2024-28](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28) | Coursework, notebooks, and applied ML archive | Public |
-| `PROJECT-DEV-Personal-AI-OS` | Agent runtime &amp; workspace layer | Private |
-| `consesus_cosmos` | Multi-node state &amp; consensus experiments | Private |
-| `student_records` | Academic records backend | Private |
+- **[AIML-1-V-2024-28](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28)** — Coursework, notebooks, and applied ML archive · `Public`
+- **PROJECT-DEV-Personal-AI-OS** — Agent runtime &amp; workspace layer · `Private`
+- **consesus_cosmos** — Multi-node state &amp; consensus experiments · `Private`
+- **student_records** — Academic records backend · `Private`
 
 ### Workflow &amp; Activity
 
