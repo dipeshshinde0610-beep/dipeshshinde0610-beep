@@ -1,22 +1,32 @@
 <div align="center">
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&weight=800&size=44&duration=4000&pause=10000&color=38BDF8&center=true&vCenter=true&repeat=false&width=640&height=78&lines=DIPESH+SHINDE"
+  src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&weight=800&size=46&duration=4000&pause=10000&color=38BDF8&center=true&vCenter=true&repeat=false&width=680&height=82&lines=DIPESH+SHINDE"
   alt="DIPESH SHINDE"
 />
 
 <img src="./assets/github-banner.png" alt="Dipesh Shinde Banner" width="100%" />
 
+<br/>
+
 <img
-  src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&weight=600&size=20&duration=3600&pause=1200&color=2DD4BF&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=78&lines=building+intelligent+software%2C+experimenting+with+agentic+workflows%2C;and+turning+ideas+into+practical+systems."
+  src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&weight=600&size=21&duration=3600&pause=1200&color=2DD4BF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=82&lines=building+intelligent+software%2C+experimenting+with+agentic+workflows%2C;and+turning+ideas+into+practical+systems."
   alt="building intelligent software, experimenting with agentic workflows, and turning ideas into practical systems."
 />
 
+<br/>
+
 **AI/ML student &amp; developer**  
-from **Indore**, <sub><sup>Indore</sup></sub>  
+from **Indore**, <kbd>Indore</kbd>  
 **Madhya Pradesh, India**
 
+<br/>
+
+[Profile](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep) · [Repositories](https://github.com/dipeshshinde0610-beep?tab=repositories) · [Actions](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/actions) · [Projects](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/projects)
+
 </div>
+
+---
 
 ### About Me
 
@@ -44,5 +54,5 @@ from **Indore**, <sub><sup>Indore</sup></sub>
 
 ### Workflow &amp; Activity
 
-- **Automation:** `.github/workflows/readme-pulse.yml` · [History](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/commits/main/README.md)
+- **Automation:** `.github/workflows/readme-pulse.yml` · [History](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/commits/1f0b2516e73666161ecaa2a8af947553a9c30fe6/README.md)
 - **Pinned / Public:** [dipeshshinde0610-beep](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep) · [AIML-1-V-2024-28](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28)
