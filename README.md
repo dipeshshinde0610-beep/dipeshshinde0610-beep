@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img
@@ -30,33 +31,78 @@ from **Indore**, <kbd>Indore</kbd>
 
 ### About Me
 
-- **Focus:** Autonomous agent tooling, orchestration, and full-stack TypeScript systems
-- **R&amp;D Tracks:** Personal AI OS concepts, multi-node state sync, and applied ML experiments
-- **Currently:** Iterating on public archives, tightening architecture, and shipping steady commits
-- **Connect:** [Profile](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep) · [Repositories](https://github.com/dipeshshinde0610-beep?tab=repositories) · [Actions](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/actions) · [Projects](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/projects)
+- **Focus** — Autonomous agent tooling, orchestration, and full-stack TypeScript systems.
+- **R&D Tracks** — Personal AI OS concepts, multi-node state synchronization, and applied ML experiments.
+- **Currently** — Improving public archives, refining architecture, and maintaining consistent development activity.
+- **Connect** — [Profile](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep) · [Repositories](https://github.com/dipeshshinde0610-beep?tab=repositories) · [Actions](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/actions) · [Projects](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/projects)
+
+---
 
 ### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,react,githubactions&theme=dark" alt="Core Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,react,githubactions&theme=dark" alt="TypeScript, JavaScript, Python, Node.js, React and GitHub Actions" />
 </p>
 
-- **Languages &amp; Runtime:** TypeScript, JavaScript, Python, Node.js
-- **Frontend &amp; Tooling:** React, automated workflows, modular docs
-- **AI / ML:** Agent pipelines, evaluation loops, applied notebooks
-  
+| Domain | Technologies & Focus |
+|:--|:--|
+| **Languages & Runtime** | TypeScript · JavaScript · Python · Node.js |
+| **Frontend & Tooling** | React · Automated Workflows · Modular Documentation |
+| **AI / ML** | Agent Pipelines · Evaluation Loops · Applied ML Notebooks |
+
+---
+
 ### Featured Modules
 
-- **[AIML-1-V-2024-28](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28)** <sub>`PUBLIC · ARCHIVE`</sub>  
-  ↳ Coursework, notebooks, and applied ML experiments
-- **PROJECT-DEV-Personal-AI-OS** <sub>`PRIVATE · CORE`</sub>  
-  ↳ Agent runtime & workspace orchestration layer
-- **consesus_cosmos** <sub>`PRIVATE · R&D`</sub>  
-  ↳ Multi-node state & consensus prototypes
-- **student_records** <sub>`PRIVATE · SERVICE`</sub>  
-  ↳ Academic records backend
+**01 · PUBLIC ARCHIVE**
 
-### Workflow &amp; Activity
+<a href="https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28">
+  <img src="https://img.shields.io/badge/AIML--1--V--2024--28-PUBLIC-2DD4BF?style=for-the-badge&logo=github&logoColor=white" alt="AIML-1-V-2024-28 Public Archive" />
+</a>
 
-- **Automation:** `.github/workflows/readme-pulse.yml` · [History](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/commits/1f0b2516e73666161ecaa2a8af947553a9c30fe6/README.md)
-- **Pinned / Public:** [dipeshshinde0610-beep](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep) · [AIML-1-V-2024-28](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28)
+Coursework, notebooks, and applied machine learning experiments.
+
+<br/><br/>
+
+**02 · PRIVATE CORE**
+
+<img src="https://img.shields.io/badge/PROJECT--DEV--Personal--AI--OS-PRIVATE-334155?style=for-the-badge&logo=github&logoColor=white" alt="PROJECT-DEV-Personal-AI-OS Private Core" />
+
+Agent runtime and personal AI workspace orchestration layer.
+
+<br/><br/>
+
+**03 · PRIVATE R&D**
+
+<img src="https://img.shields.io/badge/consesus__cosmos-PRIVATE-334155?style=for-the-badge&logo=github&logoColor=white" alt="consesus_cosmos Private R&D" />
+
+Multi-node state synchronization and consensus prototypes.
+
+<br/><br/>
+
+**04 · PRIVATE SERVICE**
+
+<img src="https://img.shields.io/badge/student__records-PRIVATE-334155?style=for-the-badge&logo=github&logoColor=white" alt="student_records Private Service" />
+
+Academic records backend and student data management.
+
+---
+
+### Workflow & Activity
+
+**Automation**
+
+` .github/workflows/readme-pulse.yml `
+
+[View Workflow History](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/commits/1f0b2516e73666161ecaa2a8af947553a9c30fe6/README.md)
+
+**Pinned / Public Repositories**
+
+- [dipeshshinde0610-beep](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep)
+- [AIML-1-V-2024-28](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28)
+
+---
+
+<p align="center">
+  <sub>Building · Experimenting · Refining · Shipping</sub>
+</p>
