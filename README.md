@@ -44,13 +44,17 @@ from **Indore**, <kbd>Indore</kbd>
 - **Languages &amp; Runtime:** TypeScript, JavaScript, Python, Node.js
 - **Frontend &amp; Tooling:** React, automated workflows, modular docs
 - **AI / ML:** Agent pipelines, evaluation loops, applied notebooks
-
+  
 ### Featured Modules
 
-- **[AIML-1-V-2024-28](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28)** — Coursework, notebooks, and applied ML archive · `Public`
-- **PROJECT-DEV-Personal-AI-OS** — Agent runtime &amp; workspace layer · `Private`
-- **consesus_cosmos** — Multi-node state &amp; consensus experiments · `Private`
-- **student_records** — Academic records backend · `Private`
+- **[AIML-1-V-2024-28](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28)** <sub>`PUBLIC · ARCHIVE`</sub>  
+  ↳ Coursework, notebooks, and applied ML experiments
+- **PROJECT-DEV-Personal-AI-OS** <sub>`PRIVATE · CORE`</sub>  
+  ↳ Agent runtime & workspace orchestration layer
+- **consesus_cosmos** <sub>`PRIVATE · R&D`</sub>  
+  ↳ Multi-node state & consensus prototypes
+- **student_records** <sub>`PRIVATE · SERVICE`</sub>  
+  ↳ Academic records backend
 
 ### Workflow &amp; Activity
 
