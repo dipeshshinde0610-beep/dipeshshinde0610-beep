@@ -1,48 +1,31 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/hud.svg" alt="Dipesh Shinde — Systems, AI/ML & TypeScript" width="100%" />
+</p>
 
-# `DIPESH SHINDE`
-`SYSTEMS // AI & ML // FULL-STACK TYPESCRIPT`
+<p align="center">
+  AI/ML &amp; systems builder from <strong>Indore, India</strong> — crafting agentic workflows, TypeScript services, and resilient state layers.
+</p>
 
-[Code](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep) · [Issues](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/issues) · [Pull Requests](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/pulls) · [Actions](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/actions) · [Projects](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/projects)
+### About Me
 
-</div>
+- **Focus:** Autonomous agent tooling, orchestration, and full-stack TypeScript systems
+- **R&amp;D Tracks:** Personal AI OS concepts, multi-node state sync, and applied ML experiments
+- **Currently:** Iterating on public archives and tightening core architecture
+- **Quick Links:** [Code](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep) · [Issues](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/issues) · [Pull Requests](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/pulls) · [Actions](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/actions) · [Projects](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/projects)
 
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,react,githubactions&theme=dark" alt="Core Stack" />
+</p>
 
-### `01 // RUNTIME TELEMETRY`
+### Featured Modules
 
-| Signal | Spec |
-| :--- | :--- |
-| **Node** | `dipeshshinde0610-beep` |
-| **Region** | `INDORE, IN` |
-| **Stack** | `TypeScript` · `Python` · `Node.js` |
-| **Mode** | Active R&D · Agent Tooling · State Sync |
-
----
-
-### `02 // STACK MATRIX`
-
-- **Agent Mesh:** Tool-use pipelines, memory routing, evaluation loops
-- **Systems & APIs:** TypeScript services, RPC/REST contracts, sync state
-- **Applied ML:** Dataset prep, model experiments, reproducible notebooks
-
----
-
-### `03 // FEATURED MODULES`
-
-| Module | Scope | State |
+| Module | What It Is | Status |
 | :--- | :--- | :--- |
-| `PROJECT-DEV-Personal-AI-OS` | Agent runtime & workspace layer | `PRIVATE` |
-| `consesus_cosmos` | Multi-node state & sync experiments | `PRIVATE` |
-| `student_records` | Academic records backend | `PRIVATE` |
-| `AIML-1-V-2024-28` | Coursework & applied ML archive | `PUBLIC` |
+| [AIML-1-V-2024-28](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28) | Coursework, notebooks, and applied ML archive | Public |
+| `PROJECT-DEV-Personal-AI-OS` | Agent runtime &amp; workspace layer | Private |
+| `consesus_cosmos` | Multi-node state &amp; consensus experiments | Private |
+| `student_records` | Academic records backend | Private |
 
----
-
-### `04 // AUTOMATION`
-
-- **Pulse Workflow:** `.github/workflows/readme-pulse.yml`
-
-<!--SYNC:START-->
-`LAST_SYNC: 2026-12-30` · `STATUS: ONLINE`
-<!--SYNC:END-->
+<p align="right">
+  <sub>Sync daemon: <code>.github/workflows/readme-pulse.yml</code> · <a href="https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/commits/main/README.md">History</a></sub>
+</p>
