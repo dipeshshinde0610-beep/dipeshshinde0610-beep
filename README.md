@@ -2,7 +2,15 @@
 
 # `DIPESH SHINDE // AI & SYSTEMS`
 
-**Autonomous Agents · Full-Stack TypeScript · Personal AI Operating Systems**
+**Autonomous Agents · Full-Stack TypeScript · Personal AI Operatin# Dipesh Shinde
+
+AI/ML student & developer in Indore, India — exploring agentic workflows, TypeScript full-stack apps, and applied ML.
+
+- **Focus:** Agent tooling, state sync experiments, practical Python/TS builds
+- **Public work:** [AIML-1-V-2024-28](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28) · [Profile](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep)
+- **Private R&D:** `PROJECT-DEV-Personal-AI-OS` (WIP), `consesus_cosmos` (WIP), `student_records` (TS)
+
+<!--SYNC:START-->Last updated: 2026-12-30<!--SYNC:END-->g Systems**
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Initializing+Personal+AI+OS...;Architecting+multi-agent+workflows+%26+TypeScript+apps;Indore%2C+India+%7C+Shipping+practical+intelligence)](https://git.io/typing-svg)
 
