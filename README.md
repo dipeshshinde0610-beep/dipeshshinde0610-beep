@@ -29,80 +29,132 @@ from **Indore**, <kbd>Indore</kbd>
 
 ---
 
-### About Me
+<h2>◈ ABOUT ME <img src="https://img.shields.io/badge/PROFILE-ONLINE-00D9FF?style=flat-square" /></h2>
 
-- **Focus** — Autonomous agent tooling, orchestration, and full-stack TypeScript systems.
-- **R&D Tracks** — Personal AI OS concepts, multi-node state synchronization, and applied ML experiments.
-- **Currently** — Improving public archives, refining architecture, and maintaining consistent development activity.
-- **Connect** — [Profile](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep) · [Repositories](https://github.com/dipeshshinde0610-beep?tab=repositories) · [Actions](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/actions) · [Projects](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/projects)
+> Exploring the intersection of intelligent systems, autonomous agents, and practical software engineering.
 
----
-
-### Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,react,githubactions&theme=dark" alt="TypeScript, JavaScript, Python, Node.js, React and GitHub Actions" />
-</p>
-
-| Domain | Technologies & Focus |
+| | |
 |:--|:--|
-| **Languages & Runtime** | TypeScript · JavaScript · Python · Node.js |
-| **Frontend & Tooling** | React · Automated Workflows · Modular Documentation |
-| **AI / ML** | Agent Pipelines · Evaluation Loops · Applied ML Notebooks |
+| <img src="https://img.shields.io/badge/01-FOCUS-00D9FF?style=flat-square" /> | Autonomous agent tooling · Orchestration · Full-stack TypeScript |
+| <img src="https://img.shields.io/badge/02-R%26D-00E5C0?style=flat-square" /> | Personal AI OS · Multi-node state sync · Applied ML |
+| <img src="https://img.shields.io/badge/03-NOW-FF6688?style=flat-square" /> | Refining architecture · Improving public archives · Shipping commits |
+| <img src="https://img.shields.io/badge/04-CONNECT-8BCAFF?style=flat-square" /> | [GitHub Profile](https://github.com/dipeshshinde0610-beep) · [Repositories](https://github.com/dipeshshinde0610-beep?tab=repositories) · [Actions](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/actions) · [Projects](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/projects) |
 
----
+<h2>◈ TECH STACK</h2>
 
-### Featured Modules
+<div align="center">
 
-**01 · PUBLIC ARCHIVE**
+<img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,react,githubactions&theme=dark" alt="Technology stack" />
 
-<a href="https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28">
-  <img src="https://img.shields.io/badge/AIML--1--V--2024--28-PUBLIC-2DD4BF?style=for-the-badge&logo=github&logoColor=white" alt="AIML-1-V-2024-28 Public Archive" />
-</a>
+<br/>
 
-Coursework, notebooks, and applied machine learning experiments.
+<img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/REACT-61DAFB?style=flat-square&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
 
-<br/><br/>
+</div>
 
-**02 · PRIVATE CORE**
+| ENGINEERING DOMAIN | CURRENT FOCUS |
+|:--|:--|
+| `01 / DEVELOPMENT` | TypeScript · JavaScript · Python · Node.js |
+| `02 / INTERFACE` | React · Modular UI · Developer Tooling |
+| `03 / INTELLIGENCE` | Agent Pipelines · Evaluation Loops · Applied ML |
+| `04 / AUTOMATION` | GitHub Actions · Automated Workflows |
 
-<img src="https://img.shields.io/badge/PROJECT--DEV--Personal--AI--OS-PRIVATE-334155?style=for-the-badge&logo=github&logoColor=white" alt="PROJECT-DEV-Personal-AI-OS Private Core" />
+<h2>◈ FEATURED MODULES <img src="https://img.shields.io/badge/4-MODULES-00D9FF?style=flat-square" /></h2>
 
-Agent runtime and personal AI workspace orchestration layer.
+<div align="center">
 
-<br/><br/>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**03 · PRIVATE R&D**
+<img src="https://img.shields.io/badge/01-PUBLIC_ARCHIVE-00E5C0?style=for-the-badge" />
 
-<img src="https://img.shields.io/badge/consesus__cosmos-PRIVATE-334155?style=for-the-badge&logo=github&logoColor=white" alt="consesus_cosmos Private R&D" />
+### AIML-1-V-2024-28
+
+<img src="https://img.shields.io/badge/ACCESS-PUBLIC-00CFA8?style=flat-square" />
+
+**Machine Learning Repository**
+
+Coursework, notebooks, and applied ML experiments.
+
+[↗ EXPLORE REPOSITORY](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/02-CORE_SYSTEM-38BDF8?style=for-the-badge" />
+
+### PROJECT-DEV-Personal-AI-OS
+
+<img src="https://img.shields.io/badge/ACCESS-PRIVATE-64748B?style=flat-square" />
+
+**Personal AI Operating System**
+
+Agent runtime and workspace orchestration layer.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/03-R%26D_LAB-FF6688?style=for-the-badge" />
+
+### consesus_cosmos
+
+<img src="https://img.shields.io/badge/ACCESS-PRIVATE-64748B?style=flat-square" />
+
+**Distributed Systems Research**
 
 Multi-node state synchronization and consensus prototypes.
 
-<br/><br/>
+</td>
+<td width="50%" valign="top">
 
-**04 · PRIVATE SERVICE**
+<img src="https://img.shields.io/badge/04-BACKEND_SERVICE-8BCAFF?style=for-the-badge" />
 
-<img src="https://img.shields.io/badge/student__records-PRIVATE-334155?style=for-the-badge&logo=github&logoColor=white" alt="student_records Private Service" />
+### student_records
 
-Academic records backend and student data management.
+<img src="https://img.shields.io/badge/ACCESS-PRIVATE-64748B?style=flat-square" />
 
----
+**Academic Records System**
 
-### Workflow & Activity
+Student data management and academic records backend.
 
-**Automation**
+</td>
+</tr>
+</table>
+
+</div>
+
+<h2>◈ WORKFLOW & ACTIVITY</h2>
+
+<img src="https://img.shields.io/badge/AUTOMATION-GITHUB_ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/WORKFLOW-READme--PULSE-00D9FF?style=for-the-badge" />
+
+**Active workflow**
 
 ` .github/workflows/readme-pulse.yml `
 
-[View Workflow History](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/commits/1f0b2516e73666161ecaa2a8af947553a9c30fe6/README.md)
+[↗ VIEW COMMIT HISTORY](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep/commits/1f0b2516e73666161ecaa2a8af947553a9c30fe6/README.md)
 
-**Pinned / Public Repositories**
+**PUBLIC ACCESS POINTS**
 
-- [dipeshshinde0610-beep](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep)
-- [AIML-1-V-2024-28](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28)
+[<img src="https://img.shields.io/badge/GITHUB_PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/dipeshshinde0610-beep/dipeshshinde0610-beep)
+[<img src="https://img.shields.io/badge/ML_ARCHIVE-00CFA8?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/dipeshshinde0610-beep/AIML-1-V-2024-28)
 
 ---
 
-<p align="center">
-  <sub>Building · Experimenting · Refining · Shipping</sub>
-</p>
+<div align="center">
+
+<img src="https://img.shields.io/badge/BUILD-EXPERIMENT-REFINE-SHIP-00D9FF?style=for-the-badge" />
+
+<br/>
+
+<sub>ENGINEERED WITH CURIOSITY · BUILT WITH INTENT</sub>
+
+</div>
